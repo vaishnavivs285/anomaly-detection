@@ -72,10 +72,99 @@ This makes it more realistic than traditional classification approaches.
 ---
 
 ## 👥 Who Benefits?
-- Individuals monitoring stress patterns
-- Organizations studying workplace stress
-- Wellness applications
-- Students learning anomaly detection
+-👥 WHO IS BENEFITING FROM THIS PROJECT?
+1️⃣ Individuals (End Users)
+
+People who want to understand their own stress patterns.
+
+How they benefit:
+
+Identify situations where stress spikes
+
+Understand impact of environment (heat, humidity, activity)
+
+Improve daily routines (sleep, work breaks, exercise)
+
+Example decision:
+
+“I get stressed in hot + low activity conditions → I should take breaks or change environment.”
+
+-Organizations / Workplaces
+
+Companies that care about employee well-being.
+
+How they benefit:
+
+Detect stressful working conditions
+
+Monitor environmental impact on employees
+
+Reduce burnout and productivity loss
+
+Example decision:
+
+“High stress anomalies appear in afternoon hours → adjust workload or workspace conditions.”
+
+-3️⃣ Wellness & Mental Health Applications (Non-Clinical)
+
+Apps that provide stress awareness, not diagnosis.
+
+How they benefit:
+
+Continuous monitoring without manual labeling
+
+Personalized stress detection
+
+Early warning system
+
+Example decision:
+
+“User shows abnormal stress patterns → suggest relaxation or break.
+
+WHAT DECISIONS CAN BE MADE USING THIS PROJECT?
+🧠 1️⃣ Early Stress Detection
+
+The system flags unusual patterns early, before stress becomes severe.
+
+Decision:
+
+Trigger a break, rest, or relaxation suggestion.
+
+-Environmental Adjustment Decisions
+
+Understand how environment contributes to stress.
+
+Decision:
+
+Improve ventilation
+
+Control temperature/humidity
+
+Reduce noise
+
+-Behavioral Pattern Monitoring
+
+Track when stress anomalies occur.
+
+Decision:
+
+Modify schedule, workload, or activity timing.
+
+-Preventive Wellness Decisions
+
+Instead of reacting to burnout, act before it happens.
+
+Decision:
+
+Recommend lifestyle changes based on recurring anomalies
+
+-Alerting & Monitoring Systems
+
+Use anomaly scores as warning signals.
+
+Decision:
+
+Set thresholds → notify user or system automatically.
 
 ---
 
